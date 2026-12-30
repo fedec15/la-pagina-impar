@@ -36,9 +36,9 @@ Julieta
 
 como la tierra al sol,
 sin alcanzarte,
-sin soltarte,
+sin soltarte.
 
-y quizá tu nombre,
+Quizá así tu nombre,
 de tanto graznarlo,
 deje de hacer
-solo la ausencia.
+sólo la ausencia.

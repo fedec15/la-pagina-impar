@@ -5,7 +5,6 @@ forma: Verso libre
 date: 2026-11-24
 year: 2026
 epigrafe: |
-  *Este verano cumpliré cincuenta años;*
   *La muerte me desgasta, incesante.*
 
   Jorge Luis Borges, «Límites»
