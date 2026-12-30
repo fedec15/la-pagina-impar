@@ -8,7 +8,7 @@ year: 2026
 
 Ella busca flores blancas.
 Las busca en el centro,
-las busca en casa.
+las busca en la casa.
 Solo encuentra lirios violetas.
 
 Ella sube con prisa al auto,
